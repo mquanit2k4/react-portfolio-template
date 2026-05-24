@@ -353,6 +353,54 @@
                             "text": "공학 수업의 수학적 및 과학적 계산에 사용."
                         }
                     }
+                },
+                {
+                    "id": 9,
+                    "img": "",
+                    "faIcon": "fa-solid fa-gem",
+                    "faIconColors": {"bg": "", "fill": "#CC0000"},
+                    "date": {"year": 2025, "month": 7},
+                    "percentage": 70,
+                    "locales": {
+                        "en": {
+                            "title": "Ruby",
+                            "text": "Learned and applied Ruby during internship at Sun* Vietnam for backend development.",
+                            "level": ""
+                        },
+                        "es": {
+                            "text": "Aprendí y apliqué Ruby durante la pasantía en Sun* Vietnam para el desarrollo backend."
+                        },
+                        "fr": {
+                            "text": "Appris et appliqué Ruby lors du stage chez Sun* Vietnam pour le développement backend."
+                        },
+                        "ko": {
+                            "text": "Sun* Vietnam 인턴십에서 백엔드 개발을 위해 Ruby를 학습하고 적용."
+                        }
+                    }
+                },
+                {
+                    "id": 10,
+                    "img": "",
+                    "faIcon": "fa-solid fa-train-tram",
+                    "faIconColors": {"bg": "", "fill": "#CC0000"},
+                    "date": {"year": 2025, "month": 7},
+                    "percentage": 65,
+                    "locales": {
+                        "en": {
+                            "title": "Ruby on Rails",
+                            "text": "Built an e-learning platform for Japanese learners at Sun* Vietnam using Ruby on Rails.",
+                            "level": ""
+                        },
+                        "es": {
+                            "text": "Construí una plataforma de e-learning para estudiantes de japonés en Sun* Vietnam usando Ruby on Rails."
+                        },
+                        "fr": {
+                            "text": "Construit une plateforme e-learning pour les apprenants de japonais chez Sun* Vietnam avec Ruby on Rails."
+                        },
+                        "ko": {
+                            "text": "Sun* Vietnam에서 Ruby on Rails를 사용하여 일본어 학습자용 이러닝 플랫폼 구축."
+                        }
+                    }
                 }
             ]
         },
