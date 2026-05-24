@@ -1,5 +1,5 @@
 {
-    "name": "Mark Choi",
+    "name": "Vu Minh Quan",
 
     "profilePictureUrl": "images/pictures/profile-picture.jpg",
     "resumePdfUrl": "",
@@ -10,48 +10,46 @@
 
     "locales": {
         "en": {
-            "localized_name": "Mark Choi",
-            "localized_name_stylized": " [[Mark {{Choi}}]]",
-            "status_message_available_for_freelance": "Available for freelance!",
+            "localized_name": "Vu Minh Quan",
+            "localized_name_stylized": "[[Vu Minh {{Quan}}]]",
+            "status_message_available_for_freelance": "Open to internship & opportunities!",
             "roles": [
+                "Software Developer",
+                "IT Student at HUST",
                 "Backend Developer",
-                "Frontend Developer",
-                "DevOps Engineer",
-                "UX Designer"
+                "Data Analytics Enthusiast"
             ],
-            "name_pronunciation_ipa": "/mark chwe/",
-            "name_pronunciation_audio_url": "audio/english-name-pronunciation.mp3"
+            "name_pronunciation_ipa": "/vuː mɪn kwɑːn/",
+            "name_pronunciation_audio_url": ""
         },
         "es": {
-            "status_message_available_for_freelance": "¡Disponible para freelance!",
+            "status_message_available_for_freelance": "¡Abierto a prácticas y oportunidades!",
             "roles": [
+                "Desarrollador de Software",
+                "Estudiante de IT en HUST",
                 "Desarrollador Backend",
-                "Desarrollador Frontend",
-                "Ingeniero DevOps",
-                "Diseñador UX"
+                "Entusiasta de Análisis de Datos"
             ]
         },
         "fr": {
-            "status_message_available_for_freelance": "Disponible pour freelance !",
+            "status_message_available_for_freelance": "Ouvert aux stages et opportunités !",
             "roles": [
+                "Développeur Logiciel",
+                "Étudiant IT à HUST",
                 "Développeur Backend",
-                "Développeur Frontend",
-                "Ingénieur DevOps",
-                "Designer UX"
+                "Passionné d'Analyse de Données"
             ]
         },
         "ko": {
-            "localized_name": "최민석",
-            "localized_name_stylized": "{{최}}민석",
-            "status_message_available_for_freelance": "프리랜스 가능합니다!",
+            "localized_name": "부민관",
+            "localized_name_stylized": "부민{{관}}",
+            "status_message_available_for_freelance": "인턴십 및 기회를 찾고 있습니다!",
             "roles": [
+                "소프트웨어 개발자",
+                "HUST IT 학생",
                 "백엔드 개발자",
-                "프론트엔드 개발자",
-                "데브옵스 엔지니어",
-                "UX 디자이너"
-            ],
-            "name_pronunciation_ipa": "/chwe min-seok/",
-            "name_pronunciation_audio_url": "audio/korean-name-pronunciation.mp3"
+                "데이터 분석 열정가"
+            ]
         }
     }
 }

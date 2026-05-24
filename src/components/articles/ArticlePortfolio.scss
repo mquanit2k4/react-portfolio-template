@@ -93,3 +93,108 @@ div.article-portfolio-item-body {
 div.article-portfolio-item-footer {
     margin-top: 10px;
 }
+
+/** ---------------- SEARCH BAR ---------------- */
+div.portfolio-search-wrapper {
+    margin-bottom: 20px;
+}
+
+div.portfolio-search-inner {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    background-color: var(--theme-boards-background);
+    border: 1.5px solid var(--theme-borders);
+    border-radius: 10px;
+    transition: border-color 0.2s ease;
+
+    &:focus-within {
+        border-color: var(--theme-primary);
+    }
+}
+
+span.portfolio-search-icon {
+    position: absolute;
+    left: 14px;
+    color: var(--theme-texts-light-2);
+    font-size: 14px;
+    pointer-events: none;
+}
+
+input.portfolio-search-input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 10px 40px 10px 38px;
+    font-size: 14px;
+    color: var(--theme-texts);
+    font-family: inherit;
+
+    &::placeholder {
+        color: var(--theme-texts-light-2);
+    }
+
+    &::-webkit-search-cancel-button {
+        display: none;
+    }
+}
+
+button.portfolio-search-clear {
+    position: absolute;
+    right: 10px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px 6px;
+    color: var(--theme-texts-light-2);
+    font-size: 13px;
+    border-radius: 4px;
+    transition: color 0.15s ease, background-color 0.15s ease;
+
+    &:hover {
+        color: var(--theme-texts);
+        background-color: var(--theme-borders);
+    }
+}
+
+/** ---------------- EMPTY STATE ---------------- */
+div.portfolio-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+    gap: 12px;
+    text-align: center;
+
+    i.portfolio-empty-state-icon {
+        font-size: 40px;
+        color: var(--theme-texts-light-2);
+        opacity: 0.5;
+    }
+
+    p.portfolio-empty-state-text {
+        margin: 0;
+        color: var(--theme-texts-light-1);
+        font-size: 15px;
+    }
+
+    button.portfolio-empty-state-reset {
+        background: none;
+        border: 1.5px solid var(--theme-primary);
+        color: var(--theme-primary);
+        border-radius: 8px;
+        padding: 6px 18px;
+        font-size: 13px;
+        cursor: pointer;
+        font-family: inherit;
+        transition: background-color 0.15s ease, color 0.15s ease;
+
+        &:hover {
+            background-color: var(--theme-primary);
+            color: #fff;
+        }
+    }
+}
