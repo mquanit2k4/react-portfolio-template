@@ -40,228 +40,203 @@
             "items": [
                 {
                     "id": 1,
-                    "img": "images/pictures/timeline-place-udacity.png",
-                    "faIcon": "",
-                    "faIconColors": {"bg": "", "fill": ""},
-                    "dateStart": {"year": 2014, "month": 1},
-                    "dateEnd": {"year": 2014, "month": 6},
+                    "img": "",
+                    "faIcon": "fa-solid fa-university",
+                    "faIconColors": {"bg": "#B22222", "fill": "#FFFFFF"},
+                    "dateStart": {"year": 2022, "month": 9},
+                    "dateEnd": {"now": true},
                     "locales": {
                         "en": {
-                            "title": "PHP Development {{Nanodegree}}",
-                            "province": "",
-                            "country": "Remote",
-                            "institution": "Udacity",
-                            "text": "Successfully completed an intensive Nanodegree program with a strong emphasis on [[PHP development]], where I gained comprehensive, hands-on experience in building dynamic and scalable web applications.",
-                            "list": [],
-                            "tags": []
+                            "title": "{{Bachelor}} in Computer Science",
+                            "province": "Hanoi",
+                            "country": "Vietnam",
+                            "institution": "Hanoi University of Science and Technology (HUST)",
+                            "text": "Studying [[Computer Science]] with a CPA of 3.65/4.0. Coursework covers algorithms, data structures, database systems, software engineering, and computer architecture.",
+                            "list": [
+                                "Data Structures & Algorithms",
+                                "Database Systems (MySQL, PostgreSQL)",
+                                "Software Engineering",
+                                "Computer Architecture",
+                                "Object-Oriented Programming (Java, C++)"
+                            ],
+                            "tags": ["Computer Science", "HUST", "GPA 3.65"]
                         },
                         "es": {
-                            "title": "Desarrollo en PHP {{Nanodegree}}",
-                            "province": "",
-                            "country": "Remoto",
-                            "institution": "Udacity",
-                            "text": "Completé con éxito un programa intensivo de Nanodegree con un fuerte enfoque en [[PHP development]], donde adquirí una experiencia práctica y completa en la creación de aplicaciones web dinámicas y escalables.",
-                            "list": []
+                            "title": "{{Grado}} en Ciencias de la Computación",
+                            "province": "Hanói",
+                            "country": "Vietnam",
+                            "institution": "Universidad de Ciencia y Tecnología de Hanói (HUST)",
+                            "text": "Estudiando [[Ciencias de la Computación]] con un CPA de 3.65/4.0. El plan de estudios cubre algoritmos, estructuras de datos, sistemas de bases de datos, ingeniería de software y arquitectura de computadoras.",
+                            "list": [
+                                "Estructuras de datos y algoritmos",
+                                "Sistemas de bases de datos (MySQL, PostgreSQL)",
+                                "Ingeniería de software",
+                                "Arquitectura de computadoras",
+                                "Programación orientada a objetos (Java, C++)"
+                            ],
+                            "tags": ["Ciencias de la Computación", "HUST", "GPA 3.65"]
                         },
                         "fr": {
-                            "title": "Développement PHP {{Nanodegree}}",
-                            "province": "",
-                            "country": "À distance",
-                            "institution": "Udacity",
-                            "text": "J'ai terminé avec succès un programme Nanodegree intensif axé sur [[PHP development]], au cours duquel j'ai acquis une expérience pratique approfondie dans la création d'applications web dynamiques et évolutives.",
-                            "list": []
+                            "title": "{{Licence}} en Informatique",
+                            "province": "Hanoï",
+                            "country": "Vietnam",
+                            "institution": "Université des Sciences et Technologies de Hanoï (HUST)",
+                            "text": "Études en [[Informatique]] avec un CPA de 3.65/4.0. Le programme couvre les algorithmes, les structures de données, les systèmes de bases de données, le génie logiciel et l'architecture des ordinateurs.",
+                            "list": [
+                                "Structures de données et algorithmes",
+                                "Systèmes de bases de données (MySQL, PostgreSQL)",
+                                "Génie logiciel",
+                                "Architecture des ordinateurs",
+                                "Programmation orientée objet (Java, C++)"
+                            ],
+                            "tags": ["Informatique", "HUST", "GPA 3.65"]
                         },
                         "ko": {
-                            "title": "PHP 개발 {{Nanodegree}}",
-                            "province": "",
-                            "country": "원격",
-                            "institution": "Udacity",
-                            "text": "[[PHP development]]에 중점을 둔 집중형 나노디그리 프로그램을 성공적으로 수료했으며, 동적이고 확장 가능한 웹 애플리케이션을 구축하는 데 있어 폭넓고 실용적인 경험을 쌓았습니다.",
-                            "list": []
+                            "title": "컴퓨터 과학 {{학사}}",
+                            "province": "하노이",
+                            "country": "베트남",
+                            "institution": "하노이 과학기술대학교 (HUST)",
+                            "text": "CPA 3.65/4.0으로 [[컴퓨터 과학]]을 전공 중. 알고리즘, 자료구조, 데이터베이스 시스템, 소프트웨어 공학, 컴퓨터 아키텍처 과목 이수.",
+                            "list": [
+                                "자료구조 및 알고리즘",
+                                "데이터베이스 시스템 (MySQL, PostgreSQL)",
+                                "소프트웨어 공학",
+                                "컴퓨터 아키텍처",
+                                "객체지향 프로그래밍 (Java, C++)"
+                            ],
+                            "tags": ["컴퓨터 과학", "HUST", "GPA 3.65"]
                         }
                     }
                 },
                 {
                     "id": 2,
-                    "img": "images/pictures/timeline-place-mit.png",
-                    "faIcon": "",
-                    "faIconColors": {"bg": "", "fill": ""},
-                    "dateStart": {"year": 2016, "month": 1},
-                    "dateEnd": {"year": 2020, "month": 12},
+                    "img": "",
+                    "faIcon": "fa-brands fa-google",
+                    "faIconColors": {"bg": "#4285F4", "fill": "#FFFFFF"},
+                    "dateStart": {"year": 2024, "month": 1},
+                    "dateEnd": {"year": 2024, "month": 6},
                     "locales": {
                         "en": {
-                            "title": "{{Bachelor}} in Computer Science",
-                            "province": "Massachusetts",
-                            "country": "US",
-                            "institution": "MIT",
-                            "text": "Earned a [[Bachelor's degree in Computer Science]], focusing on algorithms, data structures, software engineering, and web development. Gained hands-on experience through various programming projects, coding boot camps, and many collaborative team-based software development activities.",
-                            "list": [],
-                            "tags": []
+                            "title": "Google Data Analytics {{Professional Certificate}}",
+                            "province": "",
+                            "country": "Online",
+                            "institution": "Google / Coursera",
+                            "text": "Completed the [[Google Data Analytics Professional Certificate]], covering the full data analytics process: ask, prepare, process, analyze, share, and act.",
+                            "list": [
+                                "Data cleaning and transformation with SQL & Spreadsheets",
+                                "Data visualization with Tableau",
+                                "Analytical thinking and problem-solving",
+                                "Programming with R for data analysis"
+                            ],
+                            "tags": ["SQL", "Tableau", "R", "Data Analytics"]
                         },
                         "es": {
-                            "title": "{{Grado}} en Ciencias de la Computación",
-                            "province": "Massachusetts",
-                            "country": "EE. UU.",
-                            "institution": "MIT",
-                            "text": "Obtuve un [[grado en Ciencias de la Computación]], con enfoque en algoritmos, estructuras de datos, ingeniería de software y desarrollo web. Adquirí experiencia práctica a través de diversos proyectos de programación, bootcamps de codificación y actividades colaborativas de desarrollo en equipo.",
-                            "list": [],
-                            "tags": []
+                            "title": "Certificado Profesional de Análisis de Datos de {{Google}}",
+                            "province": "",
+                            "country": "En línea",
+                            "institution": "Google / Coursera",
+                            "text": "Completé el [[Certificado Profesional de Análisis de Datos de Google]], abarcando todo el proceso analítico: preguntar, preparar, procesar, analizar, compartir y actuar.",
+                            "list": [
+                                "Limpieza y transformación de datos con SQL y Hojas de cálculo",
+                                "Visualización de datos con Tableau",
+                                "Pensamiento analítico y resolución de problemas",
+                                "Programación con R para análisis de datos"
+                            ],
+                            "tags": ["SQL", "Tableau", "R", "Análisis de Datos"]
                         },
                         "fr": {
-                            "title": "{{Licence}} en informatique",
-                            "province": "Massachusetts",
-                            "country": "États-Unis",
-                            "institution": "MIT",
-                            "text": "J'ai obtenu une [[licence en informatique]], avec un accent sur les algorithmes, les structures de données, l’ingénierie logicielle et le développement web. J'ai acquis une solide expérience pratique grâce à divers projets de programmation, des bootcamps de code et des activités collaboratives en équipe.",
-                            "list": [],
-                            "tags": []
+                            "title": "Certificat Professionnel Google Data Analytics {{}}",
+                            "province": "",
+                            "country": "En ligne",
+                            "institution": "Google / Coursera",
+                            "text": "Obtenu le [[Certificat Professionnel Google Data Analytics]], couvrant tout le processus analytique : demander, préparer, traiter, analyser, partager et agir.",
+                            "list": [
+                                "Nettoyage et transformation des données avec SQL et Spreadsheets",
+                                "Visualisation des données avec Tableau",
+                                "Pensée analytique et résolution de problèmes",
+                                "Programmation avec R pour l'analyse de données"
+                            ],
+                            "tags": ["SQL", "Tableau", "R", "Analyse de Données"]
                         },
                         "ko": {
-                            "title": "컴퓨터 과학 {{학사}}",
-                            "province": "매사추세츠",
-                            "country": "미국",
-                            "institution": "MIT",
-                            "text": "알고리즘, 자료 구조, 소프트웨어 공학, 웹 개발에 중점을 둔 [[컴퓨터 과학 학사 학위]]를 취득하였습니다. 다양한 프로그래밍 프로젝트, 코딩 부트캠프, 그리고 팀 기반의 협업 활동을 통해 실무 경험을 쌓았습니다.",
-                            "list": [],
-                            "tags": []
+                            "title": "Google 데이터 분석 {{전문 수료증}}",
+                            "province": "",
+                            "country": "온라인",
+                            "institution": "Google / Coursera",
+                            "text": "[[Google 데이터 분석 전문 수료증]] 취득. 질문, 준비, 처리, 분석, 공유, 실행의 전체 데이터 분석 프로세스 학습.",
+                            "list": [
+                                "SQL 및 스프레드시트를 활용한 데이터 정제 및 변환",
+                                "Tableau를 활용한 데이터 시각화",
+                                "분석적 사고 및 문제 해결",
+                                "R을 활용한 데이터 분석 프로그래밍"
+                            ],
+                            "tags": ["SQL", "Tableau", "R", "데이터 분석"]
                         }
                     }
                 },
                 {
                     "id": 3,
-                    "img": "images/pictures/timeline-place-university-paris.png",
-                    "faIcon": "",
-                    "faIconColors": {"bg": "", "fill": ""},
-                    "dateStart": {"year": 2020, "month": 9},
-                    "dateEnd": {"year": 2022, "month": 6},
+                    "img": "",
+                    "faIcon": "fa-solid fa-laptop-code",
+                    "faIconColors": {"bg": "#1A237E", "fill": "#FFFFFF"},
+                    "dateStart": {"year": 2023, "month": 6},
+                    "dateEnd": {"year": 2023, "month": 9},
                     "locales": {
                         "en": {
-                            "title": "{{Master's}} in Artificial Intelligence",
-                            "province": "",
-                            "country": "France",
-                            "institution": "University of Paris",
-                            "text": "Completed a comprehensive Master's program focused on [[cutting-edge AI topics]], including:",
+                            "title": "Web Development {{Full Stack}} Certificate",
+                            "province": "Hanoi",
+                            "country": "Vietnam",
+                            "institution": "Hanoi University of Science and Technology (HUST)",
+                            "text": "Completed a [[21-hour Full Stack Web Development]] certificate program at HUST, covering both frontend and backend fundamentals.",
                             "list": [
-                                "Machine Learning",
-                                "Natural Language Processing (NLP)",
-                                "Neural Networks"
+                                "HTML, CSS & JavaScript fundamentals",
+                                "Responsive design",
+                                "Backend with Node.js",
+                                "Database integration"
                             ],
-                            "tags": [
-                                "Neural Networks",
-                                "Machine Learning"
-                            ]
+                            "tags": ["HTML", "CSS", "JavaScript", "Node.js", "Full Stack"]
                         },
                         "es": {
-                            "title": "{{Máster}} en Inteligencia Artificial",
-                            "province": "",
-                            "country": "Francia",
-                            "institution": "Universidad de París",
-                            "text": "Completé un programa de máster integral centrado en [[temas avanzados de IA]], incluyendo:",
+                            "title": "Certificado de Desarrollo Web {{Full Stack}}",
+                            "province": "Hanói",
+                            "country": "Vietnam",
+                            "institution": "Universidad de Ciencia y Tecnología de Hanói (HUST)",
+                            "text": "Completé un programa de certificado de [[Desarrollo Web Full Stack de 21 horas]] en HUST, cubriendo los fundamentos de frontend y backend.",
                             "list": [
-                                "Aprendizaje automático",
-                                "Procesamiento del lenguaje natural (PLN)",
-                                "Redes neuronales"
+                                "Fundamentos de HTML, CSS y JavaScript",
+                                "Diseño responsive",
+                                "Backend con Node.js",
+                                "Integración con bases de datos"
                             ],
-                            "tags": [
-                                "Redes neuronales",
-                                "Aprendizaje automático"
-                            ]
+                            "tags": ["HTML", "CSS", "JavaScript", "Node.js", "Full Stack"]
                         },
                         "fr": {
-                            "title": "{{Master}} en Intelligence Artificielle",
-                            "province": "",
-                            "country": "France",
-                            "institution": "Université de Paris",
-                            "text": "J'ai terminé un programme de master complet axé sur [[les sujets avancés en IA]], notamment :",
+                            "title": "Certificat Développement Web {{Full Stack}}",
+                            "province": "Hanoï",
+                            "country": "Vietnam",
+                            "institution": "Université des Sciences et Technologies de Hanoï (HUST)",
+                            "text": "Obtenu un certificat de [[développement web Full Stack de 21 heures]] à HUST, couvrant les fondamentaux frontend et backend.",
                             "list": [
-                                "Apprentissage automatique",
-                                "Traitement du langage naturel (NLP)",
-                                "Réseaux de neurones"
+                                "Fondamentaux HTML, CSS et JavaScript",
+                                "Design responsive",
+                                "Backend avec Node.js",
+                                "Intégration de bases de données"
                             ],
-                            "tags": [
-                                "Réseaux de neurones",
-                                "Apprentissage automatique"
-                            ]
+                            "tags": ["HTML", "CSS", "JavaScript", "Node.js", "Full Stack"]
                         },
                         "ko": {
-                            "title": "인공지능 {{석사}}",
-                            "province": "",
-                            "country": "프랑스",
-                            "institution": "파리 대학교",
-                            "text": "[[최첨단 인공지능 주제]]를 중심으로 한 종합적인 석사 과정을 수료하였으며, 주요 내용은 다음과 같습니다:",
+                            "title": "웹 개발 {{풀스택}} 수료증",
+                            "province": "하노이",
+                            "country": "베트남",
+                            "institution": "하노이 과학기술대학교 (HUST)",
+                            "text": "HUST에서 [[21시간 풀스택 웹 개발 수료증]] 프로그램 이수. 프론트엔드 및 백엔드 기초 학습.",
                             "list": [
-                                "머신러닝",
-                                "자연어 처리 (NLP)",
-                                "신경망"
+                                "HTML, CSS & JavaScript 기초",
+                                "반응형 디자인",
+                                "Node.js 백엔드",
+                                "데이터베이스 연동"
                             ],
-                            "tags": [
-                                "신경망",
-                                "머신러닝"
-                            ]
-                        }
-                    }
-                },
-                {
-                    "id": 4,
-                    "img": "images/pictures/timeline-place-harvard.png",
-                    "faIcon": "",
-                    "faIconColors": {"bg": "", "fill": ""},
-                    "dateStart": {"year": 2022, "month": 9},
-                    "dateEnd": {"year": 2025, "month": 6},
-                    "locales": {
-                        "en": {
-                            "title": "{{PhD}} in Computer Science",
-                            "province": "Massachusetts",
-                            "country": "US",
-                            "institution": "Harvard University",
-                            "text": "Currently pursuing a PhD with a focus on [[deep learning]] and its real-world applications, particularly in:",
-                            "list": [
-                                "Computer Vision",
-                                "Innovative AI research",
-                                "Developing [[novel algorithms]] for image recognition"
-                            ],
-                            "tags": [
-                                "Deep Learning", "Computer Vision", "AI Research", "Algorithms"
-                            ]
-                        },
-                        "es": {
-                            "title": "{{Doctorado}} en Ciencias de la Computación",
-                            "province": "Massachusetts",
-                            "country": "EE. UU.",
-                            "institution": "Universidad de Harvard",
-                            "text": "Actualmente cursando un doctorado con enfoque en [[aprendizaje profundo]] y sus aplicaciones en el mundo real, especialmente en:",
-                            "list": [
-                                "Visión por computadora",
-                                "Investigación innovadora en IA",
-                                "Desarrollo de [[nuevos algoritmos]] para el reconocimiento de imágenes"
-                            ],
-                            "tags": ["Aprendizaje profundo", "Visión por computadora", "Investigación en IA", "Algoritmos"]
-                        },
-                        "fr": {
-                            "title": "{{Doctorat}} en informatique",
-                            "province": "Massachusetts",
-                            "country": "États-Unis",
-                            "institution": "Université Harvard",
-                            "text": "Actuellement en doctorat, avec une spécialisation en [[deep learning]] et ses applications concrètes, notamment dans :",
-                            "list": [
-                                "La vision par ordinateur",
-                                "La recherche innovante en IA",
-                                "Le développement de [[nouveaux algorithmes]] pour la reconnaissance d’images"
-                            ],
-                            "tags": ["Apprentissage profond", "Vision par ordinateur", "Recherche en IA", "Algorithmes"]
-                        },
-                        "ko": {
-                            "title": "컴퓨터 과학 {{박사}}",
-                            "province": "매사추세츠",
-                            "country": "미국",
-                            "institution": "하버드 대학교",
-                            "text": "[[딥러닝]] 및 그 실생활 적용에 중점을 둔 박사 과정을 진행 중이며, 주요 연구 분야는 다음과 같습니다:",
-                            "list": [
-                                "컴퓨터 비전",
-                                "혁신적인 인공지능 연구",
-                                "이미지 인식을 위한 새로운 알고리즘 개발"
-                            ],
-                            "tags": ["딥러닝", "컴퓨터 비전", "AI 연구", "알고리즘"]
+                            "tags": ["HTML", "CSS", "JavaScript", "Node.js", "풀스택"]
                         }
                     }
                 }
